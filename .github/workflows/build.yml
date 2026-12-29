@@ -23,7 +23,7 @@ jobs:
       - name: Extraer proyecto
         run: |
           mkdir proyecto
-          unzip CataclismoMod_Fabric_1.21.zip -d proyecto
+          unzip CataclismoMod_Enderman_1.21_v0.2.0.zip -d proyecto
 
       - name: Preparar Gradle
         uses: gradle/actions/setup-gradle@v4
@@ -31,10 +31,10 @@ jobs:
           gradle-version: '8.8'
 
       - name: Compilar mod
-        run: gradle -p proyecto/cataclismo_mod_project build
+        run: gradle -p "proyecto/Cataclismo mod proyect" build
 
       - name: Guardar archivo JAR
         uses: actions/upload-artifact@v4
         with:
           name: Cataclismo-Mod
-          path: proyecto/cataclismo_mod_project/build/libs/*.jar
+          path: "proyecto/Cataclismo mod proyect/build/libs/*.jar"
